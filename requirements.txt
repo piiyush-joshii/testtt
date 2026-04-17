@@ -1,0 +1,14 @@
+# Core
+langgraph>=0.2.0
+groq>=0.9.0
+openai>=1.30.0
+fastapi>=0.111.0
+uvicorn>=0.30.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+
+# RAG (optional — only needed when USE_RAG=true)
+# chromadb>=0.5.0
+# sentence-transformers>=3.0.0
+# pdfplumber>=0.11.0
